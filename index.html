@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Futurebox — Motion Toolkit</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><i>✳</i> Futurebox</strong><span>Motion Toolkit</span><button id="help">?　Hướng dẫn</button></header>
+<main>
+<nav></nav>
+<section>
+<div class="line"><h1>SVG Motion</h1><small>●　PREVIEW</small></div>
+<div class="stage"><canvas tabindex="0" width="1920" height="1080" aria-label="Khung xem chuyển động"></canvas></div>
+<div class="line"><button id="play" aria-label="Phát hoặc dừng">Ⅱ</button><button id="back" title="Về đầu">↺</button><input id="time" type="range" min="0" max="1000" value="0" aria-label="Thời gian"><output></output></div>
+</section>
+<aside>
+<div class="line"><b>Thông số</b><button id="reset">Đặt lại</button></div>
+<div id="inputs"></div>
+<label>Thời lượng <span id="duration"></span><input type="range" id="seconds" min="2" max="20" value="6"></label>
+<label>Kích thước <span id="percent"></span><input type="range" id="scale" min="40" max="160" value="100"></label>
+<div class="line"><label>Nền <input id="bg" type="color" value="#090b0e"></label><label id="ink">Nét <input id="fg" type="color" value="#bcff67"></label></div>
+<hr><select id="format" aria-label="Tỉ lệ khung hình"><option>16:9　1920 × 1080</option><option>1:1　1080 × 1080</option><option>9:16　1080 × 1920</option></select>
+<div class="line"><button id="png">↓ PNG</button><button id="video">↓ Xuất video</button></div>
+<p id="status" role="status"></p>
+</aside>
+</main>
+<footer>FUTUREBOX　 /　 MOTION TOOLKIT　 01.0 <span>LOCAL STUDIO</span></footer>
+<dialog><form method="dialog"><button style="float:right">Đóng</button></form><h2>Thử chuyển động</h2>
+<p>Chọn một công cụ và thử mẫu có sẵn. Kéo thanh thời gian để xem từng thời điểm. Đặt lại để trở về mẫu.</p>
+<p>SVG Motion dùng SVG tĩnh có viewBox. Logo Rotation xoay từng nhóm hoặc hình ở cấp đầu tiên quanh tâm riêng. Hãy chuyển chữ thành đường vector và tách các nhóm trước khi xuất SVG.</p>
+<p>Kinetic Type dùng chữ một dòng. Với Carousel và Globe, chọn nhiều ảnh cùng lúc. Kéo ngang trên quả cầu để xoay, kéo dọc để nghiêng.</p>
+<p>PNG lưu khung hiện tại. Video ghi một vòng từ đầu theo thời gian thực. Giữ tab mở cho đến khi tải xong. Định dạng tùy trình duyệt. Ảnh của bạn chỉ được xử lý trên máy.</p></dialog>
+<script src="motion.js"></script></html>

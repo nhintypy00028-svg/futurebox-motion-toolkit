@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><g id="tile"><rect width="126" height="40" rx="20"/><rect y="48" width="126" height="30" rx="15"/><rect y="86" width="126" height="40" rx="20"/></g></defs>
+<use href="#tile" x="37" y="37" fill="#bcff67"/>
+<use href="#tile" x="237" y="37" fill="#bcb4ff"/>
+<use href="#tile" x="37" y="237" fill="#bcb4ff"/>
+<use href="#tile" x="237" y="237" fill="#bcff67"/>
+</svg>
